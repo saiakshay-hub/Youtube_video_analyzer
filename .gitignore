@@ -1,0 +1,12 @@
+#environment files
+.env
+
+#other practice files
+memory.py
+team.py
+agent.py
+
+#dbfiles
+agno.db
+agno.db-shm
+agno.db-wal
