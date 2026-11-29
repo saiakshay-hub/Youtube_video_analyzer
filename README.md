@@ -1,4 +1,5 @@
 YouTube Video Analyzer AI Agent 🎥🤖
+deployed link: https://saiakshay-hub-youtube-video-analyzer-ui-qrw4ew.streamlit.app/
 A Python-based AI agent that analyzes YouTube videos using their captions or transcripts. Enter a YouTube video URL in the Streamlit interface and receive a concise, structured summary of the video's content, key points, concepts, examples, and conclusions.
 Features
 - Analyze YouTube videos using captions/transcripts.
